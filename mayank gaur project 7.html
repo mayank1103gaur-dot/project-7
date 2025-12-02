@@ -1,0 +1,92 @@
+<html>
+<head>
+  <title>Star Events Management</title>
+</head>
+<body>
+
+  <!-- Header -->
+  <h1>Star Events Management</h1>
+  <p>We plan, organize, and deliver unforgettable events.</p>
+
+  <!-- Navigation -->
+  <h2>Navigation</h2>
+  <ul>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#booking">Booking</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <!-- Event Listings -->
+  <h2 id="events">Upcoming Events</h2>
+  <ul>
+    <li><b>Corporate Gala:</b> January 15, 2026 — Grand Ballroom, Delhi</li>
+    <li><b>Wedding Celebration:</b> February 10, 2026 — Rose Garden, Ghaziabad</li>
+    <li><b>Music Festival:</b> March 5, 2026 — Riverside Grounds, Noida</li>
+    <li><b>Charity Auction:</b> April 20, 2026 — Community Hall, Lucknow</li>
+  </ul>
+
+  <!-- Booking Information -->
+  <h2 id="booking">Book Your Event</h2>
+  <form action="/book" method="post">
+    <p>
+      <label>Name:</label><br>
+      <input type="text" name="name" required>
+    </p>
+    <p>
+      <label>Email:</label><br>
+      <input type="email" name="email" required>
+    </p>
+    <p>
+      <label>Phone:</label><br>
+      <input type="tel" name="phone" required>
+    </p>
+    <p>
+      <label>Event Type:</label><br>
+      <select name="event" required>
+        <option value="">Select</option>
+        <option>Wedding</option>
+        <option>Corporate</option>
+        <option>Birthday</option>
+        <option>Concert</option>
+        <option>Other</option>
+      </select>
+    </p>
+    <p>
+      <label>Date:</label><br>
+      <input type="date" name="date" required>
+    </p>
+    <p>
+      <label>Details:</label><br>
+      <textarea name="details" rows="4" cols="40" placeholder="Describe your event"></textarea>
+    </p>
+    <p>
+      <button type="submit">Submit Booking</button>
+    </p>
+  </form>
+
+  <!-- Testimonials -->
+  <h2 id="testimonials">Client Testimonials</h2>
+  <ul>
+    <li>
+      <b>Aarav:</b> "Star Events made our wedding magical. Everything was perfectly organized!"
+    </li>
+    <li>
+      <b>Neha:</b> "The corporate gala was a huge success thanks to their professional team."
+    </li>
+    <li>
+      <b>Rohan:</b> "Amazing experience at the music festival. Great coordination and atmosphere."
+    </li>
+  </ul>
+
+  <!-- Contact -->
+  <h2 id="contact">Contact Us</h2>
+  <p>Email: info@starevXXXX.com</p>
+  <p>Phone: +91-987654XXXX</p>
+  <p>Address: 789 Celebration Avenue, XXXX, India</p>
+
+  <!-- Footer -->
+  <p>2025 Star Events Management</p>
+
+</body>
+</html>
